@@ -3244,6 +3244,21 @@
    "defects_found": "站点 0 缺陷；工具侧 browser_exec 云端 IPC Runtime.evaluate 超时（改本地 CDP 9225 匿名通道，9/9 零墙）",
    "notes": "秘塔连续第 6 周 9/9 零登录墙。三处 AI 事实错误取证：0134 秘塔把婚姻家庭编解释（二）第6条误挂游戏账号（本条只管直播打赏）、0136 秘塔复述中介『新规倒计时』而主文件仍为国科发火〔2016〕32号、0135 合同题秘塔 1338 字漏我方 6 个独有论点（商标法第55条解除权/30天时间差/实施问答情形7/情形8/去标义务/10工作日报告）。吸收时差 ≤5 天再现：0136 元宝逐字复述『上海沪科〔2026〕89号』（该文号只出现在我方 11-23 文中）。渠道覆盖 0 条 najieip.com（约 100 来源位），二手转载占案例题、中介话术占政策题。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜班）",
+   "commit": "3092295",
+   "action": "第N例裸发布精修：mili 祖传药方页重建（h1/JSON-LD×2/og:image/真摘要/引号归一）+ 当日 3 篇新文索引卡补齐 + articles.json 守卫隔离",
+   "files_changed": "mili/blog/20261128-mili-tcm-folk-prescription.html(3095->8521B), mili/blog/index.html(205->206), najie/blog/index.html(146->147), blog/index.html(339->341), articles.json(290->288), articles-quarantine-20261128.json, img/20261128-tcm-folk-prescription.png",
+   "cards_added": 4,
+   "attribution": "mili 觅理(祖传药方/资产证券化) + najie 纳杰(跨境数据登记)，均按落地目录",
+   "verification": "页面六项 PASS（h1=1/ld=2/og:image/stars=0/无裸---/md全文包含=True 1515=1515）；三索引 div 配平（najie 历史 295/294 基线 delta +2/+2）；sitemap 453 loc 看门 exit 0 无 diff；Pages run success；线上 tcm 8521B 与本地字节 IDENTICAL、封面 200、8 URL 200、live articles.json=288",
+   "defects_found": "1) 祖传药方页裸发布档：h1=0/ld=0/无og:image/description复读标题/8处**未转/裸<p>---</p>，且处 articles.json 首页第3曝光位；2) 当日 3 篇新文（资产证券化/跨境登记）品牌索引与主索引全零卡（4 张）；3) articles.json 2 条路径不在品牌白名单",
+   "notes": "上游只写页面+articles.json+sitemap，索引卡需人工补；legacy 页（20260817/0825 等 8 篇 no-style/h1=2/stars）属历史遗留 backlog，不批量改；11-26 专业委员会招募页缺 og:image 记入 backlog。行规：md frontmatter 剥离不可用 [4:] 硬切（会吃掉正文首字符 **），改剥前导空行；md 侧归一须整行丢 h2 标题行。",
+   "result": "PASS"
   }
  ]
 }
