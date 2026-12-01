@@ -3289,6 +3289,21 @@
    "defects_found": ["裸发布畸形页 1 例（11-30 mili 录音证据文：h1=0/h2=0/ld=0/无 og:image/desc 复读标题/8 处 ** 未转，且处 articles.json 首页第 1 曝光位）", "摘要跨文复制 + 属性内直引号截断 1 例（11-28 中医药文 description 写成另一篇 15plan 证券化内容，ascii 引号致属性只剩 27 字）", "11-30 idle-trademark 仅有封面 PNG、无 md 页面与 articles.json 记录 = 未发布草稿，不计缺陷"],
    "notes": "上游同日已同步双索引卡与 feed（b76a643 对账补卡、0123958 feed 重建），本轮零补卡；新行规：description 属性内 ASCII 引号会让正则 [^\"]* 匹配失败 → 修属性须用 [\\s\\S]*?(\"\\s*>) 惰性匹配到属性真尾",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜间班）",
+   "commit": "326adc1",
+   "action": "重建 najie 动态标志裸发布页（h1=0/ld=0/无og:image/description复读标题）+ 封面入库 + articles.json 隔离 2 条",
+   "files_changed": ["najie/blog/20261201-najie-dynamic-mark-filing.html", "img/20261201-najie-dynamic-mark-filing.png", "articles.json", "articles-quarantine-20261201.json", "site-inbox/fix-1201-page.py", "site-inbox/guard-0918-articles-json.py", "site-inbox/log-1201.py"],
+   "cards_added": 0,
+   "attribution": "najie",
+   "verification": "核心 6 页 200（/najie/ 首轮 000 重试即 200）；线上文章页 10,315B 与本地字节一致；h1=1 / ld=2（Article+BreadcrumbList，含 @context）/ og:image=1 / **=0；封面 315,386B 线上 200；najie 索引 149 卡、主索引 344 卡，当日文各 hit=1；live articles.json 291 条；sitemap 456 loc（当日文已在，看门 exit 0 无 diff）",
+   "defects_found": "上游裸发布档 1 例：h1=0 / ld=0 / 无 og:image / og:site_name / keywords / twitter 标题图像 / description 复读标题（7,353B）；articles.json 2 条路径不在品牌白名单",
+   "notes": "正文按 md 源整页重建（房屋取 11-29 najie 精修页），md 全文包含断言=True 一字未改；3 个 h2 路标与 md 一致；直引号转中文引号",
+   "result": "PASS"
   }
  ]
 }
