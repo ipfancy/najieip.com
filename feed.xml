@@ -5,9 +5,23 @@
 <link>https://najieip.com/</link>
 <description>纳杰、爱普纳杰、觅理三机构联合发布的知识产权实务文章：专利撰写与答审、商标与著作权、诉讼与商业秘密。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 02 Dec 2026 07:01:51 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 17:04:59 +0800</lastBuildDate>
 <atom:link href="https://najieip.com/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
+<item>
+<title>商标异议期从3个月缩到2个月：60天窗口，监测必须提速</title>
+<link>https://najieip.com/najie/blog/20261202-najie-trademark-opposition-60-days.html</link>
+<guid isPermaLink="true">https://najieip.com/najie/blog/20261202-najie-trademark-opposition-60-days.html</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0800</pubDate>
+<description>新《商标法》2027年1月1日施行，第三十六条把商标异议期从3个月压到2个月，第三十九条第二款同步提前专用权起算点。窗口少30天，真正被压缩的是监测与取证时间。本文先算清两个日子，再给5类异议证据包、三档监测频率，并说清跨年公告的案件按哪个法走。</description>
+</item>
+<item>
+<title>北京专利优先审查改按总量分配：超量退回，违规一年禁荐</title>
+<link>https://najieip.com/najie/blog/20261202-najie-beijing-priority-review-quota.html</link>
+<guid isPermaLink="true">https://najieip.com/najie/blog/20261202-najie-beijing-priority-review-quota.html</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0800</pubDate>
+<description>2026年12月1日北京市知识产权局发布通知：专利优先审查推荐改按国家知识产权局分配总量统筹，超出规定数量直接退回；须采用XML电子申请；违反诚信原则的请求人或代理机构一年内不予推荐。本文拆三条硬约束、8项材料中最易卡住的3件，并给年底排期动作。</description>
+</item>
 <item>
 <title>中医药条例第14条最高罚50万，隔壁生物安全法罚1000万</title>
 <link>https://najieip.com/najie/blog/20261202-mili-tcm-investigation-ban.html</link>
@@ -273,20 +287,6 @@
 <guid isPermaLink="true">https://najieip.com/mili/blog/20261117-mili-dove-ad-role.html</guid>
 <pubDate>Tue, 17 Nov 2026 09:00:00 +0800</pubDate>
 <description>德芙被罚80万，罚单当事人却是第三方代运营上海宗正食品。广告法第2条按行为认定「广告主」，第9条第7项定性、第57条罚20万至100万；今年前三季度全国广告违法案均值4888元，本案是均值的164倍。代运营合同要写负面清单、终审留痕与全额追偿，但改不了对外的行政当事人认定。</description>
-</item>
-<item>
-<title>一年6000份保护令：没结婚分手也能申请，第29条、72小时</title>
-<link>https://najieip.com/mili/blog/20261116-mili-protection-order-72hours.html</link>
-<guid isPermaLink="true">https://najieip.com/mili/blog/20261116-mili-protection-order-72hours.html</guid>
-<pubDate>Mon, 16 Nov 2026 09:00:00 +0800</pubDate>
-<description>最高法2026年3月披露：2025年全国签发人身安全保护令6000余份。没结婚、已分手同样在保护范围内——妇女权益保障法第29条明确可申请；林某案与深圳二次保护令案说明要件与流程：72小时裁定、6个月有效期、到期前30天申请延长。</description>
-</item>
-<item>
-<title>图是我花钱做的，著作权为什么可能不在我名下——AI生成图片的权属要拆三层看</title>
-<link>https://najieip.com/najie/blog/20261116-najie-ai-image-copyright-three-layers.html</link>
-<guid isPermaLink="true">https://najieip.com/najie/blog/20261116-najie-ai-image-copyright-three-layers.html</guid>
-<pubDate>Mon, 16 Nov 2026 09:00:00 +0800</pubDate>
-<description>AI生成图片的权属要拆三层看：付款不产生作者身份，委托合同未约定归属时著作权默认在受托人；AI把「受托人」拆成模型方、操作方与出资方三个人；法院数的不是「像不像画」，而是人在生成过程中做了多少选择。本文用《著作权法》第十一、十八、十九、二十七条与北京互联网法院、磐石、开福、张家港四组裁判，给出采购四个条款与自己做图的三样留痕。</description>
 </item>
 </channel>
 </rss>
