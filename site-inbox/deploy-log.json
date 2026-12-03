@@ -3319,6 +3319,21 @@
    "defects_found": ["20261202 文章为裸发布畸形页（h1=0 / ld=0 / 无 og:image / description 复读标题 29 字 / ** ×6 / 裸 markdown 表 ×12 行）", "articles.json 2 条路径不在品牌白名单（其中 1 条指向已废 /blog/zhongguo-zhuanli-jiang-shenbao-2026.html）"],
    "notes": "三篇近 3 日文章（11-30 mili / 12-01 najie / 12-02 najie）页面与双索引卡全部齐备；12-02 文按落地目录归 najie，未改路径。新增行规：md 表格块首行为 thead、分隔行按 ^:?-{2,}:?$ 逐格判，与既有口径一致。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜间）",
+   "commit": "1e92461",
+   "action": "精修当日商标注销页（og/twitter 全套+真摘要+**→strong+清 &gt; 泄漏）；articles.json 守卫第 25 次隔离",
+   "files_changed": ["najie/blog/20261203-mili-trademark-after-company-deregistration.html", "img/20261203-mili-trademark-after-company-deregistration.png", "articles.json", "articles-quarantine-20261203.json"],
+   "cards_added": 0,
+   "attribution": "上游已发品牌卡+主卡（各 1 张），本轮零补卡",
+   "verification": "线上 200 且与本地字节 IDENTICAL 9,611B；h1=1 ld=2 og:image/site_name twitter 全套 keywords 齐备 desc 120 字 stars=0；封面 200；live articles.json=295；sitemap loc=460 (看门 exit 0 无回灌)；6/6 核心页 200",
+   "defects_found": ["当日页 og:image/twitter 缺、description 复读标题、** 未转 strong、<p>&gt; 泄漏"],
+   "notes": "articles.json 297→295；三项 live 判据脚本因 curl 截断误报，直连复验字节一致",
+   "result": "PASS"
   }
  ]
 }
