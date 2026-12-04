@@ -3334,6 +3334,21 @@
    "defects_found": ["当日页 og:image/twitter 缺、description 复读标题、** 未转 strong、<p>&gt; 泄漏"],
    "notes": "articles.json 297→295；三项 live 判据脚本因 curl 截断误报，直连复验字节一致",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜间）",
+   "commit": "5c43881",
+   "action": "精修当日 logo 著作权页（h1/Article+BreadcrumbList JSON-LD/og+twitter 全套/真摘要 179 字/6 个 h2 路标/中文引号），7,091→10,719B；封面 303KB 入库；articles.json 守卫第 28 次隔离 298→296",
+   "files_changed": ["najie/blog/20261204-mili-logo-copyright-ownership.html", "img/20261204-mili-logo-copyright-ownership.png", "articles.json", "articles-quarantine-20261204.json"],
+   "cards_added": 0,
+   "attribution": "上游已写品牌卡+主卡（各 1 张，摘要均真实），本轮零补卡",
+   "verification": "核心 6 页 6/6=200；线上页 10,719B 与本地 IDENTICAL，h1=1 ld=2(Article+BreadcrumbList) schema=2 stars=0 og:image/site_name/twitter 齐备 desc 179 字 canonical 指向 /najie/blog/；封面 200；两索引卡各 1 处（字节 147,824 / 221,161 与本地一致）；live articles.json 296，首页 top6 六条全有页面；sitemap 461 loc 看门 exit 0 无 diff",
+   "defects_found": "1 篇『部分裸发布』：h1=0 / ld=0 / 无 og:image+og:site_name+twitter:title / description 仅 19 字复读标题；articles.json 2 条非白名单路径",
+   "notes": "md_contained=True（1691=1691 字符，一字未改）；md 侧归一须整行丢弃 h2 标题行，否则永久假失败；品牌索引卡 href 为绝对路径但落点正确，不改",
+   "result": "PASS"
   }
  ]
 }
