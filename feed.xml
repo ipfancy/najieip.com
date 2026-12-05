@@ -5,22 +5,36 @@
 <link>https://najieip.com/</link>
 <description>纳杰、爱普纳杰、觅理三机构联合发布的知识产权实务文章：专利撰写与答审、商标与著作权、诉讼与商业秘密。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 07:02:05 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 16:58:41 +0800</lastBuildDate>
 <atom:link href="https://najieip.com/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
+<item>
+<title>境内打SEP官司，「反向禁令」不好使了：最高法416号裁定</title>
+<link>https://najieip.com/najie/blog/20261205-najie-sep-reverse-injunction-416.html</link>
+<guid isPermaLink="true">https://najieip.com/najie/blog/20261205-najie-sep-reverse-injunction-416.html</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
+<description>（2026）最高法知民终416号裁定：境内关联案件中，请求法院命令对方撤回保全申请的「反向行为保全」被驳回，理由是没有程序必要性、且有询问与复议等替代救济。本文拆时间线、判决三段论证与第7条五因素，给出境内互诉、救济窗口、涉外评估三条实务结论。</description>
+</item>
 <item>
 <title>SEP行政裁决草案：境外当事人真正在意的四件事</title>
 <link>https://najieip.com/najie/blog/20261205-najie-sep-administrative-adjudication-draft.html</link>
 <guid isPermaLink="true">https://najieip.com/najie/blog/20261205-najie-sep-administrative-adjudication-draft.html</guid>
-<pubDate>2026-12-05 09:00:00 +0800</pubDate>
-<description>2026年11月20日国知局公布《涉标准必要专利纠纷行政裁决和调解的若干规定（公开征求意见稿）》，8章37条，意见截至2027年1月4日。国内程序细节已另文拆过，这篇只谈跨境博弈的四个筹码：实施者可主动开局且境外诉讼不挡路、禁令与FRAND行为挂钩、费率进档案、六类证据保密。附意见窗口里最值得提的三点。</description>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
+<description>2026年11月20日国知局公布《涉标准必要专利纠纷行政裁决和调解的若干规定（公开征求意见稿）》，8章37条，意见截至2027年1月4日。条文清单国内已拆过，这篇只谈跨境博弈的四个筹码：实施者可主动开局且境外诉讼不挡路、禁令与FRAND行为挂钩、费率进档案、六类证据保密。附意见窗口里最值得提的三点。</description>
+</item>
+<item>
+<title>12月29日起，机器狗出海先过许可证：4个编码、5类物项</title>
+<link>https://najieip.com/najie/blog/20261205-najie-legged-robot-export-control.html</link>
+<guid isPermaLink="true">https://najieip.com/najie/blog/20261205-najie-legged-robot-export-control.html</guid>
+<pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
+<description>商务部、海关总署2026年第63号公告12月29日施行，腿式机器人整机、一体化关节、专用软件与十项技术纳入出口管制。本文给4个管制编码的门槛参数、报关单备注栏两种写法、7项判定参数，以及5-10倍罚款与5年禁业的罚则，附企业24天内该做的5件事。</description>
 </item>
 <item>
 <title>2027年起，作品名、字号、艺名也能拦下抢注：商标法第24条</title>
 <link>https://najieip.com/najie/blog/20261205-mili-trademark-prior-legitimate-interests.html</link>
 <guid isPermaLink="true">https://najieip.com/najie/blog/20261205-mili-trademark-prior-legitimate-interests.html</guid>
 <pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
-<description>2027年起，作品名、字号、艺名也能拦下抢注：商标法第24条</description>
+<description>店名用了八年没注册，被人抢注成商标——旧法只认「法定权利」，拦不住。2027年1月1日起施行的新《商标法》第24条把「在先权利」改为「在先合法权益」，作品名、角色名、艺名、字号都能拦。本文拆最高法征求意见稿第18至23条的五类认定标准、证据清单与「故意」的证明方法。</description>
 </item>
 <item>
 <title>以前商标证到手就稳了，现在要看图是谁的</title>
@@ -135,6 +149,13 @@
 <description>欧盟商标官费 850 欧元只是门票。代理费、异议应对、五年不使用撤销，三笔钱中国申请人签合同时看不到。附申请前五项检查与代价测算。</description>
 </item>
 <item>
+<title>选择有限时，常规选择不算创造性：（2023）最高法知行终308号</title>
+<link>https://najieip.com/aipunajie/blog/20261126-aipu-limited-choice-inventiveness.html</link>
+<guid isPermaLink="true">https://najieip.com/aipunajie/blog/20261126-aipu-limited-choice-inventiveness.html</guid>
+<pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
+<description>最高法知产法庭明确：解决技术问题时若可选方案有限，权利要求系常规选择的，一般直接认定不具创造性；非常规选择也只在有预料不到的技术效果或克服技术偏见时才可能成立。附答复审查意见与提无效的双向用法。</description>
+</item>
+<item>
 <title>打赏主播的钱，离婚能追回吗：婚姻家庭编解释二第6条</title>
 <link>https://najieip.com/mili/blog/20261126-mili-livestream-tip-divorce-recovery.html</link>
 <guid isPermaLink="true">https://najieip.com/mili/blog/20261126-mili-livestream-tip-divorce-recovery.html</guid>
@@ -147,13 +168,6 @@
 <guid isPermaLink="true">https://najieip.com/mili/blog/20261126-mili-committees-recruitment.html</guid>
 <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
 <description>北京觅理律师事务所内设知产委、出海委、AI 委三个专业协作机制，即日起公开招募协作成员：不问所别，只看做过什么。案子互相接、底稿一起写、名字一起署；不收任何费用，成员各自独立承接业务。首批截止 2026 年 12 月 31 日。</description>
-</item>
-<item>
-<title>选择有限时，常规选择不算创造性：（2023）最高法知行终308号</title>
-<link>https://najieip.com/aipunajie/blog/20261126-aipu-limited-choice-inventiveness.html</link>
-<guid isPermaLink="true">https://najieip.com/aipunajie/blog/20261126-aipu-limited-choice-inventiveness.html</guid>
-<pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
-<description>最高法知产法庭明确：解决技术问题时若可选方案有限，权利要求系常规选择的，一般直接认定不具创造性；非常规选择也只在有预料不到的技术效果或克服技术偏见时才可能成立。附答复审查意见与提无效的双向用法。</description>
 </item>
 <item>
 <title>同一个“奶茶”，两岸不在同一类：台湾商标与大陆商标的 5 个流程差异</title>
@@ -273,27 +287,6 @@
 <guid isPermaLink="true">https://najieip.com/mili/blog/20261118-mili-foreign-law-proof.html</guid>
 <pubDate>Wed, 18 Nov 2026 09:00:00 +0800</pubDate>
 <description>合同约定适用外国法，涉诉时却没人能证明那部法律是什么。浦东法院《域外法查明18问》划清规则：AI 查的不能单独提交、网页截图一般不作证据、查明报告要过三道形式关。附四类渠道与四类风险。</description>
-</item>
-<item>
-<title>芬兰没最低工资，中国工地却月扣1600欧</title>
-<link>https://najieip.com/mili/blog/20261118-mili-finland-labor-four-gates.html</link>
-<guid isPermaLink="true">https://najieip.com/mili/blog/20261118-mili-finland-labor-four-gates.html</guid>
-<pubDate>Wed, 18 Nov 2026 09:00:00 +0800</pubDate>
-<description>芬兰科特卡8亿欧元电池材料厂工地，300多名中国工人；赫尔辛基警方9月10日立案、10月30日通报劳动人口贩运与严重非法入境安排嫌疑，尚无定罪。芬兰没有全国最低工资，但行业集体协议有普遍约束力。四道关：主体、合同、钱、关系，另附出海用工三条清单。</description>
-</item>
-<item>
-<title>员工把配方贴进AI那一刻，商业秘密就已经出去了</title>
-<link>https://najieip.com/mili/blog/20261118-mili-ai-tool-trade-secret.html</link>
-<guid isPermaLink="true">https://najieip.com/mili/blog/20261118-mili-ai-tool-trade-secret.html</guid>
-<pubDate>Wed, 18 Nov 2026 09:00:00 +0800</pubDate>
-<description>深圳市场监管局2026年10月发布《人工智能工具应用中的商业秘密保护指引》，围绕AI工具采购、部署、使用、退出四环节给出保密要求，并附涉密信息上传负面清单与保密承诺参考文本。本文拆出企业最该照着做的四件事，附一页负面清单与承诺书模板。</description>
-</item>
-<item>
-<title>终本了，人还是进去了</title>
-<link>https://najieip.com/mili/blog/20261118-mili-refusal-execute-five-cases.html</link>
-<guid isPermaLink="true">https://najieip.com/mili/blog/20261118-mili-refusal-execute-five-cases.html</guid>
-<pubDate>Wed, 18 Nov 2026 09:00:00 +0800</pubDate>
-<description>两高一部2026年11月18日发布五件拒执罪典型案例：终本期间违规乘机、关联公司代收、协议离婚转移、欠付抚养费、虚假购房套取房票，五种做法全部入刑。附债权人、企业主各三件今天能做的事。</description>
 </item>
 </channel>
 </rss>
