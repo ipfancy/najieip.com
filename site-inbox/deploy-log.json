@@ -3364,6 +3364,21 @@
    "defects_found": "① 秘塔知识库滞后：850 号令公布 26 天后仍答『条例尚未正式出台施行』，来源面板为『条例（草案）』；② 元宝首版检测脚本 25s 固定等待不足（body 122 字，页面仍『正在搜索资料』），改轮询到稳定后 9/9 正常；③ 元宝 q6『责令提交证据申请书』模板比我方文章更细 → 列入补稿清单",
    "notes": "秘塔本地 CDP 9225 连续第 7 周 9/9 零登录墙；本周起 GEO 全文落盘 site-inbox/geo-full-20261205/（DB 只存摘要）；元宝正文起点按查询词回显定位并剔除尾部 UI 块；i18n 逐语言单独请求（EN 用 30,000 形态 / FR 用 30 000 形态分别核）；中文页 og:image 指向 img/20261128-tcm-folk-prescription.png（仓库已有，324KB）",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营",
+   "commit": "d10e586",
+   "action": "每日巡检：核心 6 页全 200；当日 4 篇新文六项全过；补 2 篇缺卡（najie 索引 + 主索引各 2 张）；articles.json 守卫隔离 2 条遗留 /blog/ 根路径条目 302→300；sitemap 看门 exit 0（470 loc 无 diff）",
+   "files_changed": ["najie/blog/index.html", "blog/index.html", "articles.json", "articles-quarantine-20261205.json"],
+   "cards_added": 4,
+   "attribution": "按落地目录归属：3 篇 mili- 前缀文落地 najie/blog/，canonical/og:url/双索引一致，未改路径",
+   "verification": "Pages run 47528222717 completed/success；线上 2 卡双索引 HIT + 2 页 200 + live articles.json=300，FAILS=NONE",
+   "defects_found": "① 2 篇 12-05 新文（腿式机器人出口管制、SEP 416 反向禁令）品牌索引与主索引全零卡，已由 site-index-sync 补齐；② articles.json 2 条遗留 /blog/ 根路径条目（页面存在，仅路径不合品牌白名单），已隔离 302→300；③ 3 篇 mili- 前缀文落地 najie/blog/，canonical/og:url/双索引一致，按落地目录归属不改路径",
+   "notes": "六项判据 4/4 页全过（h1=1/ld>=2/og:image/desc 非标题复读/表格已渲染/无**）；sitemap 470 loc 无回灌",
+   "result": "PASS"
   }
  ]
 }
