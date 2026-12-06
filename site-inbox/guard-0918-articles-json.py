@@ -26,7 +26,9 @@ TODAY = date.today().isoformat()
 AJ = "articles.json"
 QF = "articles-quarantine-%s.json" % TODAY.replace("-", "")
 WHITELIST = ("/najie/blog/", "/mili/blog/", "/aipunajie/blog/",
-             "/en/blog/", "/fr/blog/")
+             "/en/blog/", "/fr/blog/", "/blog/")
+# /blog/ = 主博客（2026-12-06 补：早期 2026-07~08 文章仍在 /blog/*.html，线上 200，
+#          不属「工作区路径/老 /articles/ 路径」，误判违例会误删首页有效条目）
 
 d = json.load(open(AJ, encoding="utf-8"))
 items = d if isinstance(d, list) else d.get("articles", [])
