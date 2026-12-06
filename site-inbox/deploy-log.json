@@ -3389,6 +3389,15 @@
    "commit": "a18f129",
    "action": "晚报汇总：核心 5 页 + licta 全 200（SSL 71 天）；sitemap 471 loc 本地=线上、结构 471 url/471 loc/0 重复；今日 8 个提交（新文《商标被抢注…最高10万》上线 + 手册库第三本《法定代表人辞任与涤除登记》9页）；新文 h1/description/JSON-LD 已于 07:07 补齐，仍缺 og:image；6 个手册 PDF/DOCX 线上均 200",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "22:05",
+   "agent": "SiteOps",
+   "round": "每日运营（夜班）",
+   "commit": "fa00bf6 + 3b4c8cb",
+   "action": "夜班巡检：核心 6 页 6/6 = 200（零瞬断）；补 17:07 晚报遗留缺陷——今日新文《商标被抢注…最高10万》缺 og:image/twitter 图，补站点默认 1200x630 og:image（线上 200）+ og:image 宽高 + twitter:card 升级 summary_large_image + twitter:title/description/image，4,459→4,944 字符，body 零改动、2 块 JSON-LD json.loads 全通；清理 site-inbox 已接管原始副本（文本严格为页面前身）；近 6 篇新文六项判据 6/6 全过（最近 5 篇原本全合格）；逐 slug 卡片核对 najie 索引 + 主索引各 1 张、无重复；articles.json 303/303 零违例（白名单补 /blog/：主博客 2026-07~08 存量文线上 200，此前 2 条属守卫误判）；sitemap 471 loc 与 feed 均含今日 slug；线上页面 9,172B 与本地字节完全一致",
+   "result": "PASS"
   }
 ]
 }
