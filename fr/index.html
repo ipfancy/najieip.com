@@ -538,7 +538,7 @@ footer .copyright { font-size: 13px; border-top: 1px solid rgba(255,255,255,0.1)
 </button>
 
 <script>
-lucide.createIcons();
+window.lucide && lucide.createIcons && lucide.createIcons();
 
 // Navbar scroll effect
 window.addEventListener('scroll', () => {

@@ -298,7 +298,7 @@ document.getElementById('leadForm').addEventListener('submit', function(e) {
 </footer>
 
 <script>
-lucide.createIcons();
+window.lucide && lucide.createIcons && lucide.createIcons();
 window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 80);
 });

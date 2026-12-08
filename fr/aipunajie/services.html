@@ -162,7 +162,7 @@ footer a { color: var(--accent-light); text-decoration: none; }
 </footer>
 
 <script>
-lucide.createIcons();
+window.lucide && lucide.createIcons && lucide.createIcons();
 window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 80);
 });

@@ -371,7 +371,7 @@ footer .copyright { font-size: 13px; border-top: 1px solid rgba(255,255,255,0.1)
 
 <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i data-lucide="arrow-up"></i></button>
 <script>
-lucide.createIcons();
+window.lucide && lucide.createIcons && lucide.createIcons();
 window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 100);
   document.getElementById('backTop').classList.toggle('visible', window.scrollY > 100);
