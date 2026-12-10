@@ -3425,6 +3425,15 @@
    "commit": "d72315b",
    "action": "夜班巡检：核心 6 页 6/6 = 200（零瞬断；/、/mili/、/najie/、/blog/、/sitemap.xml、/llms.txt）。五段巡检（近 3 日 7 个文章页）：六项全 OK（h1=1 / ld=2~3 / og:image / 描述非标题复读 / **=0 / 裸表=0）。site-index-sync 干跑报 6 处缺口 —— 12-09 两篇（mili 商标代理706核验、najie 上海数据产品登记）品牌栏目索引卡、/blog/ 聚合页卡、feed 条目全缺 → --apply --push 补齐（5 files, +142）。另抓第三档：mili「AI·Law 章程与招募」有品牌卡（12-09 首卡）+ sitemap + Article ld，而主索引零卡、articles.json 无条目 → 按同日同品牌卡模板补主索引卡（384→385，卡块外零改动断言 + div delta +2/+2 + 深度归零 + 卡数 385 全在 depth1/2）。articles.json 守卫 --check：308/308 合格、违例 0、首页 slice(0,6) 六条全部有页面。sitemap 看门 sitemap-auto.sh exit 0 且 loc 478 无变化（无回灌）。线上终验：主索引 235,998B / 385 卡与本地一致、charter 卡 HIT=1、两篇 12-09 卡各 HIT=1、两页 200 + 六项达标 + schema.org 齐备、两张封面 img/ 200、feed 两条 HIT、sitemap 478 loc 含两条 → FAILURES=NONE。观察：content.db articles 表近 2 天 0 条（12-07~12-09 三篇均未登记），判据改用 articles/.published.json（3 条，与站点一致）→ 上游入库链仍未回填 content.db。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜班）",
+   "commit": "cc9c324",
+   "action": "重建今日裸发布畸形页 najie/blog/20261210-mili-trademark-nonuse-ex-officio（原 h1=0、ld=0、无 og:image、描述复读标题 28 字）→ 按 md 源整页重建套同日 najie 房屋，6,953B→10,825B：h1=1 / 6 个 h2 / Article+BreadcrumbList JSON-LD（剔模板 FAQPage）schema.org=2 / 真摘要 178 字 / 封面 316KB 入库 / 正文逐段包含 1570=1570 一字未改；articles.json 守卫隔离 2 条（312→310，首页 top6 全有页面）；sitemap 看门 exit 0（479 loc 无 diff）。线上 ACTIONS cc9c324 completed/success：文章页 200（h1=1 ld=2 schema=2 ogimg=True stars=0）、封面 200、najie 索引卡 1、主索引卡 1、articles.json=310、sitemap 命中 1。另：12-08/12-09 两篇 md 包含断言初判 False 属源文缺失（仅存 _163/_zhihu 渠道变体）假失败；12-10 另两篇 md 未在 .published.json 登记，属未发布草稿，不补页。",
+   "result": "PASS"
   }
 ]
 }
