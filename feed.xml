@@ -5,14 +5,14 @@
 <link>https://najieip.com/</link>
 <description>纳杰、爱普纳杰、觅理三机构联合发布的知识产权实务文章：专利撰写与答审、商标与著作权、诉讼与商业秘密。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 23:04:02 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:01:37 +0800</lastBuildDate>
 <atom:link href="https://najieip.com/feed.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <item>
 <title>商标被撤销，复审15天，你越勤快期限越短</title>
 <link>https://najieip.com/najie/blog/20261211-mili-trademark-revocation-review-deadline.html</link>
 <guid isPermaLink="true">https://najieip.com/najie/blog/20261211-mili-trademark-revocation-review-deadline.html</guid>
-<pubDate>2026-12-11 09:00:00 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 09:00:00 +0800</pubDate>
 <description>商标被撤销后申请复审的15天期限，2026年全面修订仍未改动，但「收到之日」的算法变了：电子送达自文件发出之日起满15日即视为送达，第1天就登录查看则只剩16天；未登录、未查看不构成无法送达，不再走公告送达。新法第57条把罚款与撤销并入一条，罚款走60日行政复议、撤销走15天复审。本文给出登录「电子送达-我的收文」抄收录文日期的具体动作。</description>
 </item>
 <item>
@@ -20,7 +20,7 @@
 <link>https://najieip.com/najie/blog/20261210-mili-trademark-nonuse-ex-officio.html</link>
 <guid isPermaLink="true">https://najieip.com/najie/blog/20261210-mili-trademark-nonuse-ex-officio.html</guid>
 <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
-<description>商标法第57条：三年没用的商标，明年起商标局可以主动撤销</description>
+<description>新《商标法》第57条给撤三加了半句：国务院商标管理部门可以主动撤销，商标局不必再等他人申请。本文拆三层：第57条射程（退化通用名称＋连续三年不使用）、他人提撤三的2个月举证期与四种正当理由、新法九个月审限与撤销后无一年隔离期的新风险，并提示依职权撤销的具体程序至今未公布。</description>
 </item>
 <item>
 <title>AI 与法律实务专业委员会（AI·Law）章程与招募</title>
@@ -287,20 +287,6 @@
 <guid isPermaLink="true">https://najieip.com/najie/blog/mili-food-oem-trademark-113-order-20261122.html</guid>
 <pubDate>Sun, 22 Nov 2026 09:00:00 +0800</pubDate>
 <description>12月1日《食品委托生产监督管理办法》施行，共30条。商标授权若同时满足按委托方要求、参与全部或部分生产、交付食品三个要素，即被认定为委托生产，“我只是授权不生产”不再免责；另含10个工作日报告义务与合同自查三句话。</description>
-</item>
-<item>
-<title>离婚前把游戏账号88万卖朋友，这钱分得走吗</title>
-<link>https://najieip.com/mili/blog/20261121-mili-divorce-game-account-88w.html</link>
-<guid isPermaLink="true">https://najieip.com/mili/blog/20261121-mili-divorce-game-account-88w.html</guid>
-<pubDate>Sat, 21 Nov 2026 09:00:00 +0800</pubDate>
-<description>离婚前一个月，他把88万的游戏账号卖给朋友，钱一分没花，法院仍把卖号款纳入共同财产分割：女方三分之一、男方三分之二。为什么不是转移财产？看三个时间差——什么时候卖、卖了多少钱、钱进谁的账。</description>
-</item>
-<item>
-<title>SEP纠纷多一条8个月通道：立案10日、审限8个月</title>
-<link>https://najieip.com/najie/blog/20261121-najie-sep-administrative-ruling-37-articles.html</link>
-<guid isPermaLink="true">https://najieip.com/najie/blog/20261121-najie-sep-administrative-ruling-37-articles.html</guid>
-<pubDate>Sat, 21 Nov 2026 09:00:00 +0800</pubDate>
-<description>国家知识产权局2026年11月20日就《涉标准必要专利纠纷行政裁决和调解的若干规定（公开征求意见稿）》公开征求意见，全文37条，新设立案10个工作日、审限8个月的行政裁决通道。本文逐项拆解5项立案条件、权利人6类与实施者5类材料清单、必要性分析报告硬门槛、推定规则与FRAND四象限，并附3个高频问答。</description>
 </item>
 </channel>
 </rss>
