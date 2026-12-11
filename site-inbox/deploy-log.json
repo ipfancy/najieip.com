@@ -3449,6 +3449,21 @@
    "defects_found": "20261210 页正文以裸文本落页且 frontmatter（title/date/brand/slug/ai_smell）当正文可见、正文无 <p> 段落标签；articles.json 两条 /site-inbox/ 路径违例（品牌规范页已有同文）",
    "notes": "修复套 12-11 同日 najie 房屋（head 从模板取、article 重建、footer/CTA 原样取），11071B；12-08/12-09/12-11 三篇 md 无品牌页属未在 .published.json 登记（草稿/渠道副本 _163），不补页；site-inbox 副本与规范页字节不同者保留未删；本次 deploy-log 文本手术 +11 行 / 0 删除（末档现行 7 键短 schema 与历史 13 键并存）",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "02:00",
+   "agent": "SiteOps",
+   "round": "GEO 周追踪（第50周，周六班）",
+   "commit": "18e8632",
+   "action": "第50周 GEO 双平台 18 检查点（秘塔 3 通+6 墙 / 元宝 7 通+2 配额）+ ART-2026-0143 中医药四部法 EN/FR 同步",
+   "files_changed": 27,
+   "cards_added": 2,
+   "attribution": "ART-2026-0143 文件名带 mili- 但落地 najie/blog（canonical 一致），i18n 按落地目录为准，不改路径",
+   "verification": "本地 verify-1212-i18n.py CHECKS=75 FAILURES=0（h1=1 / h2=3 / tables=2 / ld=2 含 @context / 去 lang-bar 后 CJK=0 / EN-FR 数字按语言分别保真）；索引 en 39→40、fr 39→40（div 各 +2/+2）；中文页 hreflang 四值唯一；sitemap 484→486；DB 累计 322 检查点 / 1 命中",
+   "defects_found": "秘塔第 4 条起登录墙（周配额由 9 回落至 3）；元宝 profile 登录态失效改走匿名（7 条后配额上限）；9224 端口被其他 agent（chrome-feiguanguan）占用，改挂 9227；元宝把采集罚则挂《人类遗传资源管理条例》第 41 条（应为第 36 条）= AI 条号错，非本站缺陷",
+   "notes": "元宝对 0143/0144/0145 三篇均逐句复述我方论点（9 日/6 日吸收）但 0 署名；三张相关视频卡全被竞品占据（力邦海特财务、烙嘉知识产权前天发布、暨大广州医院宣讲）；秘塔 0143-q1 自认「无法给出统一最高罚款」= 最硬的可争夺引用位；元宝补出「2027 前口径=现行第 68 条第 4 款」与「第 81 条恶意诉讼」进补稿清单；deploy-log 文本手术 +15 行 / 0 删除",
+   "result": "PASS"
   }
 ]
 }
