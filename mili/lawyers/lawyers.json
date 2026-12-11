@@ -1,0 +1,33 @@
+{
+  "_readme": "律师专栏数据源。新增律师：复制一条、补全可核信息（执业证号以北京市律师协会公示为准），再跑 siteops_build_lawyer_pages.py。禁止填写未经本人确认的学历、年限、案例、胜诉率。",
+  "firm": {
+    "name": "北京觅理律师事务所",
+    "credit_code": "31110000MD0262382F",
+    "director": "梁雨",
+    "address": "北京市朝阳区建国门外大街丙12-12号宝钢大厦1502室",
+    "postcode": "100024",
+    "phone": "010-65150974",
+    "email_user": "collection",
+    "email_domain": "najieip.com",
+    "bar_verify": "https://www.beijinglawyers.org.cn/cgi/RnewsActionsearchLawyer.do?text3=&text4="
+  },
+  "lawyers": [
+    {
+      "slug": "huangxun",
+      "name": "黄讯",
+      "gender": "男",
+      "role": "专职律师",
+      "license": "11101202610228074",
+      "license_type": "专职律师",
+      "status": "执业",
+      "photo": "/assets/lawyers/huangxun.jpg",
+      "practice_areas": ["侵权法", "婚姻与家庭", "刑法"],
+      "practice_note": "以上为本所经司法行政机关备案的业务专长。黄讯律师在本所相应业务板块执业，具体承办事项以律所受理与指派为准。",
+      "intro": [
+        "黄讯律师是北京觅理律师事务所专职律师，执业证号 11101202610228074，执业状态正常。",
+        "本页用于当事人核对律师身份、执业机构与执业状态。页面所列执业信息取自北京市律师协会公示，如与司法行政机关最新登记不一致，以最新登记为准。"
+      ],
+      "updated": "2026-12-11"
+    }
+  ]
+}
