@@ -3464,6 +3464,21 @@
    "defects_found": "秘塔第 4 条起登录墙（周配额由 9 回落至 3）；元宝 profile 登录态失效改走匿名（7 条后配额上限）；9224 端口被其他 agent（chrome-feiguanguan）占用，改挂 9227；元宝把采集罚则挂《人类遗传资源管理条例》第 41 条（应为第 36 条）= AI 条号错，非本站缺陷",
    "notes": "元宝对 0143/0144/0145 三篇均逐句复述我方论点（9 日/6 日吸收）但 0 署名；三张相关视频卡全被竞品占据（力邦海特财务、烙嘉知识产权前天发布、暨大广州医院宣讲）；秘塔 0143-q1 自认「无法给出统一最高罚款」= 最硬的可争夺引用位；元宝补出「2027 前口径=现行第 68 条第 4 款」与「第 81 条恶意诉讼」进补稿清单；deploy-log 文本手术 +15 行 / 0 删除",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（周六夜班）",
+   "commit": "7e03a9b",
+   "action": "核心 6 页 200 巡检；精修 1 篇 mili 裸发布畸形页；两篇 najie 当日文双索引补卡；articles.json 守卫隔离",
+   "files_changed": 6,
+   "cards_added": 4,
+   "attribution": "mili 1 / najie 2 主索引 2",
+   "verification": "线上 4 页 200 + cover 200 + 三索引卡 HIT + 文章页字节一致 10099B + live articles.json 317 + Pages run success",
+   "defects_found": "mili 行政救济期限页 h1=0/ld=0/无 og:image/desc 复读/8 行裸 markdown 表；najie 两篇 12-12 新文品牌索引与主索引全零卡；articles.json 55 条违例（54 文件不存在 + 7 路径白名单）",
+   "notes": "被罚不服别急着告文 6679→10099B，正文归一后逐字相等 1640=1640；自建品牌封面入库 img/；两篇 md（agent-license-revoked 撞题撤稿 / patent-double-filing 12-13 明日稿）确认未发布，不补页",
+   "result": "PASS"
   }
 ]
 }
