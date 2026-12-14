@@ -3494,6 +3494,21 @@
    "defects_found": "①已发布缺页：20261214-mili-heli-four-questions（.published.json 12-13 12:49 有记录，品牌目录/articles.json/sitemap 全无）②部分裸发布：12-13 双申页 ld=1/desc 复读标题/无 keywords/twitter 标题缺失 ③articles.json 8 条 /site-inbox/ 坏路径（含 1 条在首页第 5 位）",
    "notes": "四问页正文按 md 源转写并收口于「一句话记住」段（其后 A/B 选项与带货块属公众号专属，改用房屋标准落款）；12-13 页补 BreadcrumbList + 真摘要 144 字 + twitter 四卡 + keywords；articles.json 用 indent=2 重写（原档同口径）；content.db 近 2 日无 published 行（滞后，以 .published.json 为准）",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "22:08",
+   "agent": "SiteOps",
+   "round": "每日运营（周一夜班）",
+   "commit": "41d15ef",
+   "action": "精修 mili 展会新颖性部分裸发布页 + articles.json 隔离 48 条",
+   "files_changed": ["mili/blog/20261214-mili-exhibition-novelty.html (3,187→10,202B)", "img/20261214-mili-exhibition-novelty.png (55KB 入库)", "articles.json (368→320，隔离 48 条)", "site-inbox/fix-1214-page.py (新增脚本)"],
+   "cards_added": 0,
+   "attribution": "mili（觅理律所博客）",
+   "verification": "本地：h1=1 / ld=2（Article+BreadcrumbList json.loads 通、@context=schema.org×2）/ og:image / twitter 四卡 / desc 去标题复读 / 引号归一 / body 文本归一后逐字相等 / 两索引卡各 1 / articles.json 320 条 0 违例 + top6 全有页；线上：页面 200 10,202B h1=1 ld=2 og:image 有 stars=0 / 封面 200 / 两索引卡 HIT / live articles.json=320；sitemap 看门 exit 0（491 loc 不变）",
+   "defects_found": "部分裸发布（h1=0 / ld=0 / 无 og:image / desc 复读标题 / 无 og:site_name / twitter card=summary / ASCII 直引号 + 裸 &gt; 前缀）；articles.json 48 条无页面条目复活",
+   "notes": "content.db 近 3 日无 published 行（滞后，以 .published.json 为准）；今日新文两索引卡上游已同步（零补卡）；核心 6 页 6/6=200；合同六问 md 未发布不入站",
+   "result": "PASS"
   }
 ]
 }
