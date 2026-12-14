@@ -1,0 +1,329 @@
+{
+ "generated": "2026-12-14",
+ "years": 5,
+ "rows": [
+  {
+   "case": "DEMO-US-001",
+   "owner": "示例客户A（机械）",
+   "cc": "US",
+   "year": "第6年",
+   "amount": 2150.0,
+   "currency": "美元",
+   "conf": "中",
+   "grace": "6个月（需缴纳附加费）"
+  },
+  {
+   "case": "DEMO-US-001",
+   "owner": "示例客户A（机械）",
+   "cc": "US",
+   "year": "第7年",
+   "amount": 4040.0,
+   "currency": "美元",
+   "conf": "中",
+   "grace": "6个月（需缴纳附加费）"
+  },
+  {
+   "case": "DEMO-US-001",
+   "owner": "示例客户A（机械）",
+   "cc": "US",
+   "year": "第8年",
+   "amount": 4040.0,
+   "currency": "美元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费）"
+  },
+  {
+   "case": "DEMO-US-001",
+   "owner": "示例客户A（机械）",
+   "cc": "US",
+   "year": "第9年",
+   "amount": 4040.0,
+   "currency": "美元",
+   "conf": "中",
+   "grace": "6个月（需缴纳附加费）"
+  },
+  {
+   "case": "DEMO-US-001",
+   "owner": "示例客户A（机械）",
+   "cc": "US",
+   "year": "第10年",
+   "amount": 4040.0,
+   "currency": "美元",
+   "conf": "中",
+   "grace": "6个月（需缴纳附加费）"
+  },
+  {
+   "case": "DEMO-EP-002",
+   "owner": "示例客户A（机械）",
+   "cc": "EP",
+   "year": "第7年",
+   "amount": 1375.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，附加费=年费×50%）"
+  },
+  {
+   "case": "DEMO-EP-002",
+   "owner": "示例客户A（机械）",
+   "cc": "EP",
+   "year": "第8年",
+   "amount": 1540.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，附加费=年费×50%）"
+  },
+  {
+   "case": "DEMO-EP-002",
+   "owner": "示例客户A（机械）",
+   "cc": "EP",
+   "year": "第9年",
+   "amount": 1700.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，附加费=年费×50%）"
+  },
+  {
+   "case": "DEMO-EP-002",
+   "owner": "示例客户A（机械）",
+   "cc": "EP",
+   "year": "第10年",
+   "amount": 1865.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，附加费=年费×50%）"
+  },
+  {
+   "case": "DEMO-EP-002",
+   "owner": "示例客户A（机械）",
+   "cc": "EP",
+   "year": "第11年",
+   "amount": 1865.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，附加费=年费×50%）"
+  },
+  {
+   "case": "DEMO-JP-003",
+   "owner": "示例客户B（电子）",
+   "cc": "JP",
+   "year": "第5年",
+   "amount": 10300.0,
+   "currency": "日元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，100%附加）"
+  },
+  {
+   "case": "DEMO-JP-003",
+   "owner": "示例客户B（电子）",
+   "cc": "JP",
+   "year": "第6年",
+   "amount": 10300.0,
+   "currency": "日元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，100%附加）"
+  },
+  {
+   "case": "DEMO-JP-003",
+   "owner": "示例客户B（电子）",
+   "cc": "JP",
+   "year": "第7年",
+   "amount": 24800.0,
+   "currency": "日元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，100%附加）"
+  },
+  {
+   "case": "DEMO-JP-003",
+   "owner": "示例客户B（电子）",
+   "cc": "JP",
+   "year": "第8年",
+   "amount": 24800.0,
+   "currency": "日元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，100%附加）"
+  },
+  {
+   "case": "DEMO-JP-003",
+   "owner": "示例客户B（电子）",
+   "cc": "JP",
+   "year": "第9年",
+   "amount": 24800.0,
+   "currency": "日元",
+   "conf": "高",
+   "grace": "6个月（需缴纳附加费，100%附加）"
+  },
+  {
+   "case": "DEMO-BR-004",
+   "owner": "示例客户B（电子）",
+   "cc": "BR",
+   "year": "第8年",
+   "amount": 1600.0,
+   "currency": "巴西里亚尔",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-BR-004",
+   "owner": "示例客户B（电子）",
+   "cc": "BR",
+   "year": "第9年",
+   "amount": 1600.0,
+   "currency": "巴西里亚尔",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-BR-004",
+   "owner": "示例客户B（电子）",
+   "cc": "BR",
+   "year": "第10年",
+   "amount": 1600.0,
+   "currency": "巴西里亚尔",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-BR-004",
+   "owner": "示例客户B（电子）",
+   "cc": "BR",
+   "year": "第11年",
+   "amount": 2200.0,
+   "currency": "巴西里亚尔",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-BR-004",
+   "owner": "示例客户B（电子）",
+   "cc": "BR",
+   "year": "第12年",
+   "amount": 2200.0,
+   "currency": "巴西里亚尔",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-UP-005",
+   "owner": "示例客户A（机械）",
+   "cc": "UP",
+   "year": "第6年",
+   "amount": 475.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "到期后6个月内可补缴（加收该年年费50%）"
+  },
+  {
+   "case": "DEMO-UP-005",
+   "owner": "示例客户A（机械）",
+   "cc": "UP",
+   "year": "第7年",
+   "amount": 630.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "到期后6个月内可补缴（加收该年年费50%）"
+  },
+  {
+   "case": "DEMO-UP-005",
+   "owner": "示例客户A（机械）",
+   "cc": "UP",
+   "year": "第8年",
+   "amount": 815.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "到期后6个月内可补缴（加收该年年费50%）"
+  },
+  {
+   "case": "DEMO-UP-005",
+   "owner": "示例客户A（机械）",
+   "cc": "UP",
+   "year": "第9年",
+   "amount": 990.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "到期后6个月内可补缴（加收该年年费50%）"
+  },
+  {
+   "case": "DEMO-UP-005",
+   "owner": "示例客户A（机械）",
+   "cc": "UP",
+   "year": "第10年",
+   "amount": 1175.0,
+   "currency": "欧元",
+   "conf": "高",
+   "grace": "到期后6个月内可补缴（加收该年年费50%）"
+  },
+  {
+   "case": "DEMO-AU-006",
+   "owner": "示例客户C（化工）",
+   "cc": "AU",
+   "year": "第7年",
+   "amount": 380.0,
+   "currency": "澳大利亚元",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-AU-006",
+   "owner": "示例客户C（化工）",
+   "cc": "AU",
+   "year": "第8年",
+   "amount": 420.0,
+   "currency": "澳大利亚元",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-AU-006",
+   "owner": "示例客户C（化工）",
+   "cc": "AU",
+   "year": "第9年",
+   "amount": 465.0,
+   "currency": "澳大利亚元",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-AU-006",
+   "owner": "示例客户C（化工）",
+   "cc": "AU",
+   "year": "第10年",
+   "amount": 540.0,
+   "currency": "澳大利亚元",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  },
+  {
+   "case": "DEMO-AU-006",
+   "owner": "示例客户C（化工）",
+   "cc": "AU",
+   "year": "第11年",
+   "amount": 645.0,
+   "currency": "澳大利亚元",
+   "conf": "高",
+   "grace": "6个月（附加费）"
+  }
+ ],
+ "totals": [
+  {
+   "currency": "日元",
+   "amount": 95000.0
+  },
+  {
+   "currency": "美元",
+   "amount": 18310.0
+  },
+  {
+   "currency": "欧元",
+   "amount": 12430.0
+  },
+  {
+   "currency": "巴西里亚尔",
+   "amount": 9200.0
+  },
+  {
+   "currency": "澳大利亚元",
+   "amount": 2450.0
+  }
+ ],
+ "note": "仅含库内已核费率；标「需人工核」的未估算。汇率未折算。"
+}
