@@ -94,6 +94,9 @@ def main():
 <meta name="description" content="全球知识产权官方资源导航：WIPO、CNIPA、USPTO、EPO、EUIPO、JPO、KIPO 等 {total} 个官方数据库与检索入口，按国际组织、各国专利商标局、聚合检索、法规判例、商业平台分类，每周自动校验链接可用性。">
 <title>全球知识产权官方资源导航 — 纳杰・爱普纳杰・觅理</title>
 <link rel="canonical" href="{CANON}">
+<link rel="alternate" hreflang="zh-CN" href="https://najieip.com/resources.html">
+<link rel="alternate" hreflang="en" href="https://najieip.com/en/resources.html">
+<link rel="alternate" hreflang="x-default" href="https://najieip.com/resources.html">
 <meta property="og:title" content="全球知识产权官方资源导航 — 纳杰・爱普纳杰・觅理">
 <meta property="og:description" content="WIPO、CNIPA、USPTO、EPO、EUIPO、JPO、KIPO 等 {total} 个官方数据库与检索入口，按类目整理，每周自动校验。">
 <meta property="og:image" content="https://najieip.com/assets/og-najie.png">

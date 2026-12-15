@@ -353,14 +353,6 @@
  },
  {
   "cat": "法规、判例与政策",
-  "org": "WIPO",
-  "name": "WIPO Lex",
-  "url": "https://www.wipo.int/wipolex/en/",
-  "note": "各国立法、条约与判例原文",
-  "region": "全球"
- },
- {
-  "cat": "法规、判例与政策",
   "org": "最高人民法院",
   "name": "知识产权法庭",
   "url": "https://ipc.court.gov.cn/",
