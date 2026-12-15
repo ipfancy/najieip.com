@@ -1,0 +1,458 @@
+[
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO 世界知识产权组织",
+  "url": "https://www.wipo.int/",
+  "note": "国际知识产权条约、政策与全球服务入口",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "PATENTSCOPE 专利检索",
+  "url": "https://patentscope.wipo.int/search/en/search.jsf",
+  "note": "PCT 国际申请全文检索，含多语言全文",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "Global Brand Database 全球品牌数据库",
+  "url": "https://branddb.wipo.int/",
+  "note": "商标近似与品牌检索，覆盖多国官方数据",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "Madrid Monitor",
+  "url": "https://madrid.wipo.int/",
+  "note": "马德里商标国际注册状态、指定领土与续展",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "Hague System 国际外观设计",
+  "url": "https://www.wipo.int/hague/en/",
+  "note": "海牙体系外观设计国际注册",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO Lex 法规与条约库",
+  "url": "https://www.wipo.int/wipolex/en/",
+  "note": "各国知识产权法律法规、条约原文与判例",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO IP Portal",
+  "url": "https://ipportal.wipo.int/",
+  "note": "WIPO 各服务统一办事入口",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO Academy",
+  "url": "https://academy.wipo.int/",
+  "note": "WIPO 官方培训课程与教材",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO 仲裁与调解中心",
+  "url": "https://www.wipo.int/amc/en/",
+  "note": "域名争议（UDRP）与知识产权 ADR",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "WIPO",
+  "name": "WIPO 域名争议判例库",
+  "url": "https://www.wipo.int/amc/en/domains/search/",
+  "note": "UDRP/URS 裁定检索",
+  "region": "全球"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "EPO",
+  "name": "EAPO 欧亚专利组织",
+  "url": "https://www.eapo.org/en/",
+  "note": "欧亚专利（EAEU 地区）",
+  "region": "欧亚"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "ARIPO",
+  "name": "ARIPO 非洲地区工业产权组织",
+  "url": "https://www.aripo.org/",
+  "note": "非洲 22 个英语国家地区申请",
+  "region": "非洲"
+ },
+ {
+  "cat": "国际组织与全球数据库",
+  "org": "OAPI",
+  "name": "OAPI 非洲知识产权组织",
+  "url": "https://www.oapi.int/",
+  "note": "非洲 17 个法语国家统一申请",
+  "region": "非洲"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "CNIPA",
+  "name": "国家知识产权局",
+  "url": "https://www.cnipa.gov.cn/",
+  "note": "专利、商标、地理标志主管机关",
+  "region": "中国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "CNIPA",
+  "name": "中国商标网",
+  "url": "https://sbj.cnipa.gov.cn/sbj/index.html",
+  "note": "商标查询、公告与业务办理",
+  "region": "中国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "CNIPA",
+  "name": "专利检索及分析系统",
+  "url": "https://pss-system.cponline.cnipa.gov.cn/",
+  "note": "官方中文专利检索（网页有反爬，浏览器访问）",
+  "region": "中国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "USPTO",
+  "name": "美国专利商标局",
+  "url": "https://www.uspto.gov/",
+  "note": "美国专利与商标主管机关",
+  "region": "美国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "USPTO",
+  "name": "Patent Public Search",
+  "url": "https://ppubs.uspto.gov/pubwebapp/",
+  "note": "美国专利全文与审查档案",
+  "region": "美国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "USPTO",
+  "name": "Trademark Search",
+  "url": "https://tmsearch.uspto.gov/",
+  "note": "美国商标状态与文件检索",
+  "region": "美国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "EPO",
+  "name": "欧洲专利局",
+  "url": "https://www.epo.org/",
+  "note": "欧洲专利授权与审查",
+  "region": "欧洲"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "EPO",
+  "name": "Espacenet",
+  "url": "https://worldwide.espacenet.com/",
+  "note": "全球专利文献检索（EPO）",
+  "region": "全球"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "EPO",
+  "name": "European Patent Register",
+  "url": "https://register.epo.org/",
+  "note": "欧洲专利案件状态、文件与期限",
+  "region": "欧洲"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "EUIPO",
+  "name": "欧盟知识产权局",
+  "url": "https://www.euipo.europa.eu/",
+  "note": "欧盟商标与注册外观设计",
+  "region": "欧盟"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "EUIPO",
+  "name": "eSearch plus",
+  "url": "https://www.euipo.europa.eu/eSearch/",
+  "note": "EUTM/RCD 查询",
+  "region": "欧盟"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "JPO",
+  "name": "日本特许厅",
+  "url": "https://www.jpo.go.jp/",
+  "note": "日本专利、商标、外观",
+  "region": "日本"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "JPO",
+  "name": "J-PlatPat",
+  "url": "https://www.j-platpat.inpit.go.jp/",
+  "note": "日本专利商标检索与审查档案",
+  "region": "日本"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "KIPO",
+  "name": "韩国特许厅",
+  "url": "https://www.kipo.go.kr/",
+  "note": "韩国专利商标主管机关",
+  "region": "韩国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "KIPO",
+  "name": "KIPRIS",
+  "url": "https://www.kipris.or.kr/",
+  "note": "韩国专利商标检索",
+  "region": "韩国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "UKIPO",
+  "name": "英国知识产权局",
+  "url": "https://www.gov.uk/government/organisations/intellectual-property-office",
+  "note": "英国专利、商标、外观",
+  "region": "英国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "IP Australia",
+  "name": "澳大利亚知识产权局",
+  "url": "https://www.ipaustralia.gov.au/",
+  "note": "澳大利亚专利商标外观",
+  "region": "澳大利亚"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "CIPO",
+  "name": "加拿大知识产权局",
+  "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en",
+  "note": "加拿大专利商标",
+  "region": "加拿大"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "INPI BR",
+  "name": "巴西国家工业产权局",
+  "url": "https://www.gov.br/inpi/",
+  "note": "巴西专利商标",
+  "region": "巴西"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "IMPI",
+  "name": "墨西哥工业产权局",
+  "url": "https://www.gob.mx/impi",
+  "note": "墨西哥专利商标",
+  "region": "墨西哥"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "INAPI",
+  "name": "智利国家工业产权局",
+  "url": "https://www.inapi.cl/",
+  "note": "智利专利商标",
+  "region": "智利"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "CIPC",
+  "name": "南非公司与知识产权委员会",
+  "url": "https://www.cipc.co.za/",
+  "note": "南非商标专利登记",
+  "region": "南非"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "Rospatent",
+  "name": "俄罗斯联邦知识产权局",
+  "url": "https://www.rupto.ru/",
+  "note": "俄罗斯专利商标",
+  "region": "俄罗斯"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "DPMA",
+  "name": "德国专利商标局",
+  "url": "https://www.dpma.de/",
+  "note": "德国专利、商标、外观",
+  "region": "德国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "INPI FR",
+  "name": "法国国家工业产权局",
+  "url": "https://www.inpi.fr/",
+  "note": "法国专利商标外观",
+  "region": "法国"
+ },
+ {
+  "cat": "主要国家／地区专利与商标局",
+  "org": "IPOS",
+  "name": "新加坡知识产权局",
+  "url": "https://www.ipos.gov.sg/",
+  "note": "新加坡专利商标",
+  "region": "新加坡"
+ },
+ {
+  "cat": "聚合检索与免费工具",
+  "org": "EUIPO/多国",
+  "name": "TMview",
+  "url": "https://www.tmdn.org/tmview/",
+  "note": "多国商标统一检索（含图样）",
+  "region": "全球"
+ },
+ {
+  "cat": "聚合检索与免费工具",
+  "org": "EUIPO/多国",
+  "name": "DesignView",
+  "url": "https://www.tmdn.org/tmdsview/",
+  "note": "多国外观设计统一检索",
+  "region": "全球"
+ },
+ {
+  "cat": "聚合检索与免费工具",
+  "org": "WIPO",
+  "name": "Global Design Database",
+  "url": "https://www.wipo.int/designdb/en/",
+  "note": "海牙体系+多国注册外观设计",
+  "region": "全球"
+ },
+ {
+  "cat": "聚合检索与免费工具",
+  "org": "Google",
+  "name": "Google Patents",
+  "url": "https://patents.google.com/",
+  "note": "专利全文检索与引证网络",
+  "region": "全球"
+ },
+ {
+  "cat": "聚合检索与免费工具",
+  "org": "Lens.org",
+  "name": "Lens.org 专利与学术",
+  "url": "https://www.lens.org/",
+  "note": "专利＋文献联合检索（免费账号）",
+  "region": "全球"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "WIPO",
+  "name": "WIPO Lex",
+  "url": "https://www.wipo.int/wipolex/en/",
+  "note": "各国立法、条约与判例原文",
+  "region": "全球"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "最高人民法院",
+  "name": "知识产权法庭",
+  "url": "https://ipc.court.gov.cn/",
+  "note": "最高人民法院知识产权法庭裁判文书与庭审",
+  "region": "中国"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "最高人民法院",
+  "name": "中国裁判文书网",
+  "url": "https://wenshu.court.gov.cn/",
+  "note": "全国法院裁判文书检索",
+  "region": "中国"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "EPO",
+  "name": "Boards of Appeal 判例",
+  "url": "https://www.epo.org/en/boards-of-appeal",
+  "note": "EPO 申诉委员会决定",
+  "region": "欧洲"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "USPTO",
+  "name": "PTAB 专利审判与上诉委员会",
+  "url": "https://www.uspto.gov/patents/ptab",
+  "note": "美国专利无效/上诉决定",
+  "region": "美国"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "CNIPA",
+  "name": "国家知识产权局 公告公报",
+  "url": "https://www.cnipa.gov.cn/col/col74/index.html",
+  "note": "国家知识产权局公告公报",
+  "region": "中国"
+ },
+ {
+  "cat": "法规、判例与政策",
+  "org": "CNIPA",
+  "name": "国家知识产权局 政策解读",
+  "url": "https://www.cnipa.gov.cn/col/col66/index.html",
+  "note": "政策文件解读",
+  "region": "中国"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "智慧芽 PatSnap",
+  "name": "智慧芽 Eureka",
+  "url": "https://www.zhihuiya.com/",
+  "note": "AI Agent 平台（含 TRIZ 找方案等）",
+  "region": "全球"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "专利汇",
+  "name": "专利汇",
+  "url": "https://www.patenthub.cn/",
+  "note": "专利检索与技术分析",
+  "region": "中国"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "Clarivate",
+  "name": "Clarivate",
+  "url": "https://www.clarivate.com/",
+  "note": "Derwent 专利数据与分析",
+  "region": "全球"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "LexisNexis",
+  "name": "LexisNexis IP",
+  "url": "https://www.lexisnexisip.com/",
+  "note": "专利数据与分析工具",
+  "region": "全球"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "Anaqua",
+  "name": "Anaqua",
+  "url": "https://anaqua.com/",
+  "note": "IP 资产管理（年费/期限）",
+  "region": "全球"
+ },
+ {
+  "cat": "商业数据平台（需订阅）",
+  "org": "Dennemeyer",
+  "name": "Dennemeyer",
+  "url": "https://www.dennemeyer.com/",
+  "note": "国际 IP 管理与年费服务",
+  "region": "全球"
+ }
+]
