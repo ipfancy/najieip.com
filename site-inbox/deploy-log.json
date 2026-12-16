@@ -3524,6 +3524,21 @@
    "defects_found": "上游裸发布（head 缺 JSON-LD×2 / og:image / keywords / twitter 标题图像 / 真摘要，twitter:card 停在 summary）；正文加粗标记被上游剥成纯文本（2 处）；site-inbox 遗留重复副本",
    "notes": "上游 4707fd1 已同步两索引卡 + feed + articles.json 单条，本轮零补卡；content.db articles 表近 3 日零记录（滞后，巡检改以 .published.json + 落盘页为准）；git log --since=3.days 会把像素批量提交触及的 355 个旧页拉进窗口，新文六项扫描改用文件名日期前缀过滤（20261213-20261215 共 4 页全 OK）",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "22:05",
+   "agent": "SiteOps",
+   "round": "每日运营（12-16 夜班）",
+   "commit": "2b9177b",
+   "action": "精修 12-16 mili 裸发布页（商业秘密保护规定第15条 劳动仲裁举证）：补 Article+BreadcrumbList JSON-LD（含 @context）+ og:image/og:site_name/og:locale/keywords + twitter 四卡 + 真摘要 209 字",
+   "files_changed": ["mili/blog/20261216-mili-trade-secret-arbitration-evidence.html"],
+   "cards_added": 0,
+   "attribution": "mili/blog 落地目录（canonical/og:url 一致）；品牌索引与主索引上游已各 1 卡",
+   "verification": "核心 6 页 6/6=200；页面 6312→10580B，h1=1 h2=3 ld=2 og:image=1 desc 209 字、**=0 裸表=0、正文与 md 全文包含=True；index 卡 mili 1 + main 1；articles.json 322/322 零违例（今日 top1）；sitemap 497 loc 看门 exit 0 无 diff；线上复验通过",
+   "defects_found": ["部分裸发布：ld=0 / 无 og:image / 无 og:site_name / keywords 缺 / twitter:card=summary / description 复读标题 29 字"],
+   "notes": "site-inbox 上游副本与已发布页全等，按已接管删除（20261216）",
+   "result": "PASS"
   }
 ]
 }
