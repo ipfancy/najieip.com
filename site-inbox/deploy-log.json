@@ -3554,6 +3554,21 @@
    "defects_found": "① 上游「已发布但站点无页」：.published.json 有 20261217T08:52 记录，但 mili/blog 无页面、双索引零卡、articles.json/sitemap 均无条目 ② content.db articles 表止于 12-06（滞后 11 天，未登记当日文）",
    "notes": "md 源在 articles/published/ 而非 articles/（新位置）；封面 cover-20261217-mili-fake-invoice-ten-thousand.png 同在 published/。guard-0918 articles.json 322/322 零违例（未再复活）。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "22:10",
+   "agent": "SiteOps",
+   "round": "每日运营（12-18 夜班）",
+   "commit": "c813c9d（上游 publish 0bce307 + 索引对账 e74d4b3，本班零改动）",
+   "action": "每日运营巡检（五段：页面存在 → 页面六项 + md 正文包含 → 品牌卡 → 主卡 → articles.json 前 6 位）零缺陷零修复；sitemap 看门 exit 0",
+   "files_changed": ["site-inbox/deploy-log.json"],
+   "cards_added": 0,
+   "attribution": "20261218 mili「专利法第33条 修改超范围」文：上游 0bce307 已同步 mili 卡（230）+ 主卡（hits=1）+ articles.json 首位 + feed.xml + sitemap + 封面入库",
+   "verification": "核心 6 页 6/6=200（零瞬断）；页面 10,887B h1=1 h2=3 ld=2(Article+BreadcrumbList, @context=2) og:image=1 desc 182 字非标题复读 **=0 裸表=0 canonical 指向 /mili/blog/；线上页字节 10,887 == 本地 10,887 严格一致；og:image 首查 200；feed.xml 2 hits / sitemap 1 hit（499 loc）；live articles.json 324 条 slug rank=1；guard-0918 --check 324/324 零违例 + 首页 top6 六条全有页面；sitemap-auto.sh exit 0 无 diff 无回灌",
+   "defects_found": "无（五段巡检全 PASS；md 源为 articles/published/*_163.md 分发版，正文比对 SequenceMatcher 0.9585，差异仅为 h2 路标与分发 CTA 尾行，无正文截断）",
+   "notes": "零修复夜班：上游本日四项（页/品牌卡/主卡/articles.json）齐全，未再做补卡或精修；deploy-log 文本手术 +15/0（178 条）",
+   "result": "PASS"
   }
 ]
 }
