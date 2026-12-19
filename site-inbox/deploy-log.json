@@ -3584,6 +3584,21 @@
    "defects_found": "元宝 q1 首次只读首页（编辑器未就绪，未生成回答）已重试补齐；误命中「何自刚」经 DOM 定位=侧边栏登录昵称（nick-info-name x=66）判误报并剔除（geo-fix-1219-ybq1.py 换行重算）；秘塔把新商标法第21条答成程序性规定（AI 条号错，非本站缺陷）；元宝以最高法入库案例（奔富/Penfolds）+ 深圳中院 1250 万反证 ART-0147 标题「赢了也拿不到钱」（需 Writer 复核）",
    "notes": "秘塔 9/9 + 元宝 9/9 双通道全满（上周 3+7）；本周三文 3-5 日龄只算基线，满 7 日下周六有效判定；秘塔 0146-q3「两个月展出证明」自认「并未完全对应」= 最硬可争夺位；元宝 0146-q1 补出「宽限期只救中国、救不了欧洲/海外」进补稿清单；5 张相关视频卡全部竞品（智信禾 1 周前、道可特 1 周前、黄继保律师 5 天前、王春林 3 月前、霍晓辰律师 5 月前）；CDP 9225 被 fanqie agent 占用改起 9232；元宝 q1 需轮询编辑器就绪后再输入；deploy-log 文本手术 +15 行 / 0 删除",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "22:20",
+   "agent": "siteops",
+   "round": "每日运营（周六夜班）",
+   "commit": "efd5391",
+   "action": "每日巡检：核心6页+llms.txt 全200；当日新文（mili 编造专利申请人罚）页面六项达标，清理两类泄漏标记（<p>---</p>→<hr>、<p>&gt; 前缀）并删字节相同 site-inbox 副本；品牌卡/主卡/articles.json 首位/feed/sitemap 全命中（零补卡）",
+   "files_changed": ["mili/blog/20261219-mili-fabricated-patent-applicant-penalty.html", "site-inbox/deploy-log.json"],
+   "cards_added": 0,
+   "attribution": {"brand": "mili", "note": "上游 527b2ed 已落页面+品牌卡+主卡+articles.json，SiteOps 仅做泄漏清理"},
+   "verification": {"http_200": "8/8", "six_checks": "PASS", "md_contained": "PASS", "live_bytes_match": "PASS", "articles_json_violations": 0},
+   "defects_found": ["frontmatter/hy 泄漏：<p>---</p> 裸 hr 残渣 + <p>&gt; 转义 blockquote 前缀（md 源 57/70 行 hr 与 35 行引用块）"],
+   "notes": "articles.json 325 条 0 违例（首页 top6 全有页面）；sitemap 502 loc（efd5391 自动纳入 1 条）；hreflang 缺席属未译文章的常态（12-17/12-18 同样 0）",
+   "result": "PASS"
   }
 ]
 }
