@@ -3675,6 +3675,21 @@
    "defects_found": ["FAQ 三个新页缺 og:image + twitter card（上游 04b724a 只写了 canonical/og:title/desc/site_name）", "site-inbox/20261224-mili-employee-loan-5000w.html 与已发布 mili/blog 页字节全等（上游副本残留）"],
    "notes": "今日新文页面质量合格（上游 7505825/be6b375 一次落齐页面+双索引卡+articles.json+封面），零补卡。唯一修复面是 04b724a 新增的 3 个 FAQ 页的社交卡片缺失：自托管封面已生成入库（img/faq-*.png），meta 补在 canonical 之前一行插入，正文未改一字。FAQ 页不入博客索引卡（FAQ 资源页口径，与 cnptes 架构图页同类）。articles.json 守卫本轮 0 违例（上游近期未再复活隔离条目），首页 top6 第 2-4 位为 3 个 FAQ 页均已上线。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（夜班）",
+   "commit": "",
+   "action": "每日巡检：核心6页HTTP + 今日新文页面六项 + 三索引卡逐slug核对 + articles.json守卫 + 索引/feed对账 + sitemap看门 + 线上字节终验",
+   "files_changed": ["site-inbox/diag-1225.py", "site-inbox/check-1225-six.py", "site-inbox/live-1225.py", "site-inbox/log-1225.py", "site-inbox/deploy-log.json"],
+   "cards_added": 0,
+   "attribution": "n/a",
+   "verification": "核心6页 6/6=200（零瞬断）；今日文 najie 12-25 706号公告清理：11743B / h1=1 / ld=2 / og:image 有 / desc 149 字非标题复读 / ** 0 / 裸表 0；近3日三篇文（mili 12-23 商标新规待定稿、mili 12-24 员工贷款5000万、najie 12-25 706号公告）主索引卡与品牌索引卡各 1 张（逐 slug h[23] href 计数，零缺口零补卡）；articles.json 守卫 337/337 零违例、首页 slice(0,6) 六条全有页面；site-index-sync 干跑 333 篇缺口 0（索引与 feed 已对齐）；sitemap-auto 看门 exit 0 静默（514 loc 无 diff）；线上：文章页 200 且字节与本地严格一致 11743B、主索引卡 HIT=1、najie 索引 172063B 含卡、og:image PNG 200、live articles.json 337 条 —— FAILURES=NONE",
+   "defects_found": 0,
+   "notes": "零缺陷日：上游发布链（publish+双索引+articles.json+sitemap+feed）本轮全部到位，未出现裸发布/漏卡/首页404。新增三脚本入库（diag-1225.py / check-1225-six.py / live-1225.py）供后续复用。",
+   "result": "PASS"
   }
 ]
 }
