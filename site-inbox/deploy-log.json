@@ -3720,6 +3720,21 @@
    "defects_found": 0,
    "notes": "零缺陷日。① 12-26 文源 md 被上游改名为 .md.bak-20261226-070521，正文包含校验改用该档通过（1720==1720），页尾未截断；② 该页 h2=0（源文小标题写为独立加粗行，正文一字未少）记录不修，避免改正文；③ articles 目录有 4 篇未发布 md（mili 12-25 gaoqi-reuse-ip / nice-class-2027、12-26 ai-cover-four-rights / employee-departure-secrets），.published.json 无记录、站上无页属排期未到，非「已发布缺页」；④ content.db articles 表最新 publish_date 仍为 2026-12-06（表陈旧），发布判据一律以 .published.json 为准。",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "22:05",
+   "agent": "SiteOps",
+   "round": "每日运营（周日晚间班）",
+   "commit": "",
+   "action": "每日巡检：核心6页HTTP + 当日新文页面六项/JSON-LD解析 + 三索引卡逐slug + articles.json守卫 + sitemap/feed收录 + site-inbox上游副本清理",
+   "files_changed": ["site-inbox/diag-1227e.py", "site-inbox/log-1227e.py", "site-inbox/deploy-log.json", "site-inbox/20261227-mili-livestream-trademark.html(删除副本)"],
+   "cards_added": 0,
+   "attribution": "mili/blog/20261227-mili-livestream-trademark.html",
+   "verification": "核心6页 6/6=200（首轮即通，零瞬断）；当日文 11,992B：h1=1/h2 有/ld=2 两块 json.loads 全通（Article+BreadcrumbList）/og:image+twitter 齐/description 182 字非标题复读/** 0/裸表 0/schema.org×2 且 https://*** 0；品牌索引 mili 该 slug 卡 1 张（238 卡）、主索引 1 张（412 卡）；articles.json 339/339 零违例、首页 top6 六条全有页面；sitemap 收录 1 处、feed.xml 2 处；site-inbox 副本与已发布页字节全等 → 按行规删除",
+   "defects_found": "无（当日文上游发布已含站点页+双索引+BlogPosting+封面图；早班已报零缺陷）",
+   "notes": "当日 md 基源缺失（articles/ 仅有 _163/_zhihu/_bilibili/_toutiao/_weibo 渠道副本），正文包含判据本轮未复验——早班 diag-1227-md.py 已过；行规：md 基源缺失时从已发布 HTML <article> 抽正文，勿判缺损。",
+   "result": "PASS"
   }
 ]
 }
