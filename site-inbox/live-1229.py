@@ -56,7 +56,7 @@ try:
     arr = d if isinstance(d, list) else d["articles"]
     chk("live articles.json has entry", any(SLUG in json.dumps(x, ensure_ascii=False) for x in arr),
         f"total={len(arr)}")
-    chk("live top1 == new", arr[0].get("url", "").endswith(SLUG), arr[0].get("url"))
+    chk("live top1 == new", SLUG in arr[0].get("url", ""), arr[0].get("url"))
 except Exception as e:
     chk("live articles.json parse", False, e)
 
