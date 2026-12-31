@@ -3780,6 +3780,21 @@
    "defects_found": "20261229 页 frontmatter 泄漏 5 行 + 摘要 slug 前缀污染（上轮补建遗留）；已本地修复提交 351024f",
    "notes": "①git push 在本会话被审批闸门 BLOCKED（直调与旧记录里的 .sh 路径均未再试），提交仅落本地，待何律批准后推 origin/main ②摘要自动抓取再次踩「泄漏行污染」：本轮连 meta description + 2 ld+json 一并被 'slug:' 前缀带脏，修法 = 抽段过滤不得匹配 ^(slug|title|date|brand): 且须同时修 JSON-LD description ③三篇近两日文 h2=0、页尾 <p>---</p> 属该批房屋正常 ④articles.json 上游新条为四键、历史条 6+ 键，混存属常态不报违例",
    "result": "PASS"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "22:00",
+   "agent": "SiteOps",
+   "round": "每日运营（周四晚间班）",
+   "commit": "pending",
+   "action": "每日巡检：核心 6 页 200（零瞬断）；12-27~12-31 六篇文章页六项判据全过（h1=1 / ld=2 / og:image / description 真摘要 / **=0 / 无裸表 / 无 frontmatter 泄漏）、md 与页面正文一致性无缺段、品牌索引卡与主索引卡各 1 张；articles.json 344/344 零违例、首页 top6 六条全有页面；sitemap 526 loc 已含今日 slug、feed 70 条含今日 slug；线上今日页与本地字节完全一致（11,863B delta 0）；清 site-inbox 3 个与已发布页字节相同的上游副本",
+   "files_changed": 5,
+   "cards_added": 0,
+   "attribution": "mili 20261231-mili-trademark-law-version",
+   "verification": "核心 6 页 200；mili 索引线上 264,153B 与本地一致且今日卡 HIT；主索引 254,708B 一致且今日卡 HIT；sitemap 线上 526 loc = 本地；今日页线上 11,863B 与本地字节相同（ld=2 / og:image / h1=1）；articles.json 守卫 344/344",
+   "defects_found": "0 项需修复；记录两条观察：(1) content.db articles 表最新 publish_date 停在 2026-12-06（129 条），12 月新文靠 .published.json 与站点文件核对，属上游登记滞后；(2) <p>---</p> 分隔符为房屋模板产物（42/456 页），非 frontmatter 泄漏，不动",
+   "notes": "无补卡、无修复、无隔离；sitemap-auto 看门待跑；deploy-log 文本手术追加（+15 行 / 0 删除）",
+   "result": "PASS"
   }
 ]
 }
