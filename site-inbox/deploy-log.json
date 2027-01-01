@@ -3795,6 +3795,21 @@
    "defects_found": "0 项需修复；记录两条观察：(1) content.db articles 表最新 publish_date 停在 2026-12-06（129 条），12 月新文靠 .published.json 与站点文件核对，属上游登记滞后；(2) <p>---</p> 分隔符为房屋模板产物（42/456 页），非 frontmatter 泄漏，不动",
    "notes": "无补卡、无修复、无隔离；sitemap-auto 看门待跑；deploy-log 文本手术追加（+15 行 / 0 删除）",
    "result": "PASS"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "22:02",
+   "agent": "SiteOps",
+   "round": "每日运营",
+   "commit": "f97ced2",
+   "action": "巡检当日新文 mili《商标法第49条：主动注销闲置商标》+ 核心页/索引/articles.json/feed 对账 + 清 site-inbox 上游重复副本 + deploy-log 追加",
+   "files_changed": 2,
+   "cards_added": 0,
+   "attribution": "mili 20270101-mili-voluntary-cancellation-one-year",
+   "verification": "核心 6 页 6/6 = 200（/、/mili/、/najie/、/blog/、/sitemap.xml、/llms.txt，单次零瞬断）；今日页六项全过（h1=1 / ld=2 Article+BreadcrumbList json 合法 / og:image+twitter / desc 165 字非标题复读 / **=0 / 裸表=0）+ 正文完整（12 段 + 1 表 + 8 li，收口段与免责声明在位，md 源正文逐段一致）/ canonical 指 mili 落地目录 / schema.org=2 bad_mask=0；双索引卡齐（mili 243 卡 今日 1 张、主 416 卡 今日 1 张，无重复）；sitemap 527 loc 已含今日 slug 且 lastmod=2027-01-01；articles.json 守卫 345/345 零违例、首页 top6 六条全有页面；site-index-sync 扫描 341 篇缺口 0；sitemap-auto 看门 exit 0 静默（无回灌）",
+   "defects_found": "0 项需修复；两条观察：(1) content.db articles 表近 3 日零记录（上游登记滞后），12 月/1 月新文改以 .published.json + 站点文件核对，本轮今日文经 .published.json 与两索引确认已上线；(2) 今日页无 <h2> 路标（源文亦无 ## 小标题），非缺陷不补",
+   "notes": "无补卡、无修复、无隔离；删 site-inbox 与已发布页字节相同（9,844B）的上游副本 1 个；deploy-log 文本手术追加（+15 行 / 0 删除）",
+   "result": "PASS"
   }
 ]
 }
