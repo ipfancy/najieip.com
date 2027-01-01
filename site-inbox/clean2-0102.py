@@ -1,6 +1,6 @@
 import os
 SI = "/Users/ziganghe/wiki/najieip-verify/site-inbox"
-for f in ("dump-0102.py", "dump2-0102.py", "dump3-0102.py", "probe-0102.py"):
+for f in ("probe-log-0102.py", "probe-log2-0102.py", "probe-log3-0102.py", "clean-0102.py"):
     p = os.path.join(SI, f)
     if os.path.exists(p):
         os.remove(p)
